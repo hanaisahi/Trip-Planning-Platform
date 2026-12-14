@@ -115,4 +115,13 @@ document.addEventListener("DOMContentLoaded", () =>{
         });
     }
 
+    const destContainer = document.getElementById("destCardsContainer");
+    if(destContainer){
+        const cards = Array.form(destcontainer.queryselectAll(".dest-card"));
+        const filterButtons = document.querySelectorAll("#filterButtons .filter-pill");
+        const destSearchInput = document.getElementById("destSearchInput");
+        const destCount = document.getElementById("destCount");
+
+    }
+
 })

@@ -795,7 +795,7 @@ textarea{
     min-width:260px;
     background: var(--bg-surface);
     border:1px solid var(--border-light);
-    border-radiu: var(--raadius-pill);
+    border-radius: var(--raadius-pill);
 }
 
 .catalog-layout,
@@ -827,7 +827,7 @@ textarea{
 
 .slot-pill{
     padding:3px 10px;
-    font-weigth:600;
+    font-weight:600;
     color:var(--text-primary);
     background:var(--radius-pill);
     border-radius:var(--radius-pill);
@@ -862,7 +862,7 @@ textarea{
     display:flex;
     gap:8px;
     flex-direction:column;
-    fobnt-size:0.88rem;
+    font-size:0.88rem;
     color:var(--text-muted);
 }
 
@@ -927,7 +927,7 @@ textarea{
 .stat-box{
     display:flex;
     flex:1;
-    pading:16px;
+    padding:16px;
     flex-direction:column;
     background: var(--bg-canvas);
     border-radius:var(--radius-md);
