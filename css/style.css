@@ -305,7 +305,7 @@ html {
   text-transform: uppercase;
 }
 
-/* Teksti + Start Your Journey fiks mbi shigjeta në këndin e poshtëm majtas */
+
 .hero-copy {
   position: absolute;
   bottom: 82px;
@@ -367,7 +367,7 @@ html {
   color: #ffffff;
 }
 
-/* Shigjetat në këndin e poshtëm majtas */
+
 .slider-controls {
   position: absolute;
   bottom: 24px;
@@ -421,7 +421,7 @@ html {
   background: #ffffff;
 }
 
-/* Karta Preview e ulur në këndin e poshtëm djathtas të fotos */
+
 .hero-preview-card {
   position: absolute;
   bottom: 24px;
@@ -461,7 +461,7 @@ html {
   font-weight: 600;
 }
 
-/* Search Bar poshtë fotos */
+
 .search-bar-card {
   display: flex;
   align-items: center;
