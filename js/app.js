@@ -179,5 +179,17 @@ const urlParams = new URLSearchParams(windows.location.search);
         destSearchInput.value = paramQuery;
     }
     applyDestinationFilters();    
-}
-});
+
+    const toggleButtons = document.querySelectorAll(".toggle-password");
+    toggleButtons.forEach(button) => {
+        button.addEventListener("click", () =>{
+            const targetId = button.dataset.target;
+            const input = document.getElementById(targetId);
+            if(!input) return;
+
+            const isHidden = input,type === "password";
+            input.type = isHidden ? "text" : "password";
+            button.textContent = isHidden ? "Hide" : "Show";
+
+        });
+    });
