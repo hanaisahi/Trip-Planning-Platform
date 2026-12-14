@@ -35,6 +35,52 @@
         </div>
 
     </header>
+    
+    <main class="container auth-page-main">
+        <section class="auth-split-card">
+            <div class="auth-visual" style="background-image: url('images/login-view.jpg');">
+                <div class="herp-overlay"></div>
+                <div class="auth-visual-copy">
+                    <span class="hero-location-pill">Member Access</span>
+                    <h2>Welcome Back to you Next Horizon</h2>
+                    <p>>Access saved itineraries, private coastal charters, and upcoming trip details.</p>
+                </div>
+            </div>
+            <div class="auth-form-panel">
+                <span class="eyebrow-pill">• Account Sign In</span>
+                <h1 class="auth-titlle">Login</h1>
+                <p class="auth-subtext">Enter your credentials to continue your journey.</p>
+
+                <form id="loginForm" class="styled-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" name="emai" required placeholder="hana@example.com"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <div class="password-input-wrap">
+                            <input type="password" id="loginPassword" name="password" required minlength="6" placeholder="Enter your password"/>\
+                            <button type="button" class="toggle-password" data-target="loginPassword">Show</button>
+                        </div>
+                    </div>
+
+                    <div class="form-inline-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe" name="remember"/>
+                            <span>Keep me signed in</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-dark-pill full-width">Sign In</button>
+                    <div class="form-feedback" id="loginFeedbacl" role="status"></div>
+                </form>
+
+                <p class="auth-switch-text">Dont have and account yet? <a href="register.html">Create here</a></p>
+            </div>
+        </section>
+
+    </main>
 
     <footer class="site-footer">
     <div class="container footer-inner">
