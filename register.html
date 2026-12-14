@@ -32,6 +32,101 @@
       </div>
     </div>
   </header>
+
+  <main class="conatiner auth-page-main">
+    <section class="auth-split-card">
+        <div class="auth-visual" style="background-image: url('images/register-view.jpg');">
+          <div class="hero-overlay"></div>
+        <div class="auth-visual-copy">
+          <span class="hero-location-pill">Join Aurelia</span>
+          <h2>Curated Journeys Tailored to Your Style</h2>
+          <p>Register to unlock member-only departures, seasonal previews, and personal concierge support.</p>
+        </div>
+      </div>
+      
+      <div class="auth-form-panel">
+        <span class="eyebrow-pill">• New Traveler Profile</span>
+        <h1 class="auth-title">Create Account</h1>
+        <p class="auth-subtext">Fill in your details and travel preferences below.</p>
+
+        <form id="registeForm" class="styled-form">
+            <div class="form-row-two">
+                <div class="form-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" name="fullName" required paceholder="hana Isa"  />
+
+                 </div>
+
+                 <div class="form-group">
+                    <label for="regEmail">Email Address</label>
+                    <input type="email" id="regEmail" name="email" require placeholder="hana@example.com"/>
+                 </div>
+            </div>
+
+            <div class="form-row-two">
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <div class="password-input-wrap">
+                        <input type="password" id="regPassword" name="password" required minlenth="6" placeholder="Min. 6 Characters"/>
+                        <button type="button" class="toggle-password" data-target="regPassword">Show</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="regCornfimPassword">Confirm Password</label>
+                    <div class=" password-input-wrap">
+                        <input type="password" id="regCofirmPaddword" name="conrfimPassword" required minLength="6" placeholder="Repet passwrd"/>
+                        <button type="button" class="toggle-password" data-target="regConfirmPassword">Show</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fprm-group">
+                <label for="regRegion">Preferred Destination Region</label>
+                <select id="regRegion" name="region" required>
+                    <option value="">Seelect a region..</option>
+                    <option value="mediterranean">Mediterranean & Amafli Coast</option>
+                    <option value="alphine">Swiss & Italian Alps</option>
+                    <option value="highlands">Northern Highlands & Fjords</option>
+                    <option value="islands">Tropical Islands & Retreats</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <span class="field-group-label">Preferred Travel Style</span>
+                <div class="radio-group-row">
+                    <label class="radio-pill">
+                        <input type="radio" name="travelStyle" value="coastal" checked/>
+                        <span> Coastal Luxury</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="travelStyle" value="nature" />
+                        <span> Nature & Hiking</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="travelStyle" value="cultural"/>
+                        <span>Cultural Retreat</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="regTerms" name="terms" required/>
+                    <span>I agree to the Terms of Service and Privacy Policy</span>
+                </label>
+            </div>
+
+             <button type="submit" class="btn-dark-pill full-width">Complete Registration</button>
+             <div class="form-feedback" id="registerFeedback" role="status"></div>
+        </form>
+
+        <p class="auth-switch-text">Already have an account? <a href="login.html">Sign in here</a></p>
+        </div>
+    </section>     
+  </main>
+
+
     <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
