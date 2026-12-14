@@ -8,6 +8,12 @@ document.addEventListener("DOMContentLoaded", () =>{
             menuToggle.setAttributed("arial-expanded", String(isOpen));
         })
     }
+    const currentPage = window.location.pathname.split("/").pop() || "home.html";
+  document.querySelectorAll(".site-header a[href]").forEach((link) => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("active");
+    }
+  });
 
     const slides = [
         {
