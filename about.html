@@ -63,8 +63,40 @@
                         </div>
                     </div>
                 </article>
+
+
+                <section class="contact-card">
+                    <h2>Plan a Custom Itinerary</h2>
+                    <p>Send us your preferred travel window and our specialists will reply within 24 hours.</p>
+                    <form id="contactForm" class="style-form">
+                        <div class="form-row-two">
+                            <div class="form-group">
+                                <label for="contactName"> Full Name</label>
+                                <input typr="text" i="contactName" required placeholder="Hana Isa"/>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Adress</label>
+                                <input type="email" id="contactEmail" required placeholder="hana@example.com"/>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactTopic">Preferred Experience</label>
+                            <select id="contactTopic">
+                                <option value="Coastal Riviera">Coastal & Riviera Escape</option>
+                                <option value="Alpine Expedition">Alpine & Nature Expedition</option>
+                                <option value="Private Group">Private Group Retreat</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" row="3" required placeholder="Tell us about your travel dates and group size..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-dark-pill">Send Inquiry</button>
+                        <div class="form-feedback" id="contactFeedback" role="status"></div>
+                    
+                    </form>
             </section>
-        </div>
+        </section>
+        
 
     </main>
 
