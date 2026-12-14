@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Destinations- Aurelia Travels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+     <header class="site-header">
+        <div class="container header-inner">
+            <nav class="nav-links" id="mainNav" arial-label="Primary Navigation">
+                <a href="home.html">Home</a>
+                <a href="destinations.html" class="active">Destinations</a>
+                <a href="about.html">About Us</a>
+                <a href="login.html" class="mobile-only-link">Login</a>
+                <a href="register.html" class="mobile-only-link">Register</a>
+            </nav>
+
+            <a href="home.html" class="brand-logo">Aurelia</a>
+
+            <div class="header-actions">
+                <a href="login.html" class="class=btn-ghost">Login</a>
+                <a href="register.html" class="btn-dark-pill">Register</a>
+                <button type="button"  class="menu-toggle" id="menuToggle" arial-label="Toggle Menu" arial-expands="false">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+     </header>
+
+     <main class="container page-main">
+        <section class="page-intro">
+            <span class="eyebrow-pill">• Pick the Place</span>
+            <h1 class="page-title">Curated Destinations</h1>
+            <p class="section-lead">Filtered by ladscape or search your ideal region.Every package includes accommodation and private transfers.</p>
+
+            <div class="filtered-toolbar">
+                <div class="filter-pills" id="filterButtons">
+                    <button type="button" class="filter-pill active" data-category="all">All Places(9)</button>
+                    <button type="button" class="filter-pill" data-category="coastal">Coastal</button>
+                    <button type="button" class="filter-pill" data-category="mountains">Mountains</button>
+                    <button type="button" class="filter-pill" data-category="lakes">Lakes & Waterfalls</button>
+                </div>
+
+                <div class="catalog-layout">
+                    <section class="catalog-grid" id="destCardsContainer">
+                        <article class="dest-card" data-category="coastal" data-title="positano amalfi coast italy">
+                            <div class="dest-card-media">
+                                <img src="images/dest-positano.jpg" alt="Positano Riviera"/>
+                                <span class="country-badge">Italy</span>
+                                <span class="rating-badge">★ 4.9</span>
+                            </div>
+                          <div class="dest-card-body">
+                            <div class="trip-meta-row">
+                                <span class="slot-pill">4 Slots Left</span>
+                                <span>5 Days • Private</span>
+                            </div>
+                            <h3>Positano Cliffside Escape</h3>
+                            <p>Cliffside suites overlooking the tyrrhenian Sea with private yacht excursions.</p>
+                            <div class="dest-card-footer">
+                                <span class="price-tag">$790</span>
+                                <a href="register.html" class="card-link">Book Seat →</a>
+                            </div>
+                          </div>
+                        </article>
+
+                         <article class="dest-card" data-category="lakes" data-title="lake lucerne switzerland alpine">
+                            <div class="dest-card-media">
+                                <img src="images/dest-lucerne.jpg" alt="Lake Lucerne"/>
+                                <span class="country-badge">Switzerland</span>
+                                <span class="rating-badge">★ 4.8</span>
+                            </div>
+                          <div class="dest-card-body">
+                            <div class="trip-meta-row">
+                                <span class="slot-pill">Open Trip</span>
+                                <span>4 Days • Full Board</span>
+                            </div>
+                            <h3>Lake Lucerne & Alpine Peaks</h3>
+                            <p>Lakeside wooden chalets, panoramis cogwheel trains, and serene boat crossings.</p>
+                            <div class="dest-card-footer">
+                                <span class="price-tag">$680</span>
+                                <a href="register.html" class="card-link">Book Seat →</a>
+                            </div>
+                          </div>
+                        </article>
+
+                         <article class="dest-card" data-category="mountains" data-title="isle of skye scotland highlands uk">
+                            <div class="dest-card-media">
+                                <img src="images/dest-skye.jpg" alt="Isle of Skye"/>
+                                <span class="country-badge">Scotland</span>
+                                <span class="rating-badge">★ 4.9</span>
+                            </div>
+                          <div class="dest-card-body">
+                            <div class="trip-meta-row">
+                                <span class="slot-pill">3 Slots Left</span>
+                                <span>6 Days • Guided</span>
+                            </div>
+                            <h3>Isle of Skye Highlands</h3>
+                            <p>Emerald sea cliffs,dramatic valley ridges and histroic coastal manor stays.</p>
+                            <div class="dest-card-footer">
+                                <span class="price-tag">$720</span>
+                                <a href="register.html" class="card-link">Book Seat →</a>
+                            </div>
+                          </div>
+                        </article>
+
+                         <article class="dest-card" data-category="coastal" data-title="whitehaven beach australian reef">
+                            <div class="dest-card-media">
+                                <img src="images/dest-whitehaven1.jpg" alt="Whitehaven Beach"/>
+                                <span class="country-badge">Australia</span>
+                                <span class="rating-badge">★ 4.9</span>
+                            </div>
+                          <div class="dest-card-body">
+                            <div class="trip-meta-row">
+                                <span class="slot-pill">Open Trip</span>
+                                <span>3 Days • Private</span>
+                            </div>
+                            <h3>Whitehaven Turquoise Cove</h3>
+                            <p>Silicia white sands,coral reef snorkeling and sunset catamaran dining.</p>
+                            <div class="dest-card-footer">
+                                <span class="price-tag">$540</span>
+                                <a href="register.html" class="card-link">Book Seat →</a>
+                            </div>
+                          </div>
+                        </article>
+                    </section>
+                </div>
+
+            </div>
+        </section>
+     </main>
+</body>
+</html>
