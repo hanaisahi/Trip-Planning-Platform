@@ -102,4 +102,82 @@ document.addEventListener("DOMContentLoaded", () =>{
         });
     }
 
-})
+    const homeSearchForm = document.getElementById("homeSearchFrom");
+    if(homeSearchForm){
+        homeSearchForm.addEventListener("submit",(e) =>{
+            e.preentDefault();
+            const query = document.getElementById("homeLocationInput").value.trim();
+            const landscape = document.getElementById("homeLandscapeSelecet").value;
+            const params = new URLSearchParams();
+            if(lasndscape && landscape !=="all") params.set("landscape", landscape);
+            if(query) params.set("q", query);
+            window.location.href = `destination.html?${params.toString()}`;
+        });
+    }
+
+    const destContainer = document.getElementById("destCardsContainer");
+    if(destContainer){
+        const cards = Array.form(destcontainer.queryselectAll(".dest-card"));
+        const filterButtons = document.querySelectorAll("#filterButtons .filter-pill");
+        const destSearchInput = document.getElementById("destSearchInput");
+        const destCount = document.getElementById("destCount");
+        
+        let activeCategory = "all";
+        let searchTerm = "";
+
+        function applyDestinationFiletrs(){
+            let visibleCount = 0;
+            cards.forEach((card) =>{
+                const cardCat = card.dataset.category;
+                const cardTitle = card.dataset.title || "";
+                const matchesCat = activeCategory === "all" || cardCat === activeCategory;
+                const matchesQuery = cardTitle.includes(searchTerm.toLowerCase());
+
+                if(matchesCat && matchesQuery) {
+                    card.style.display = flex;
+                    visibleCount++''
+                }else{
+                    card.style.display="none";
+                }
+
+            });
+
+            if(destCount){
+                destCount.textContent = `Showing ${visibleCount} curated Destination${visibleCount ===1 ? : "s"}`;
+
+            }
+        }
+        filterButtons.forEach((btn) => {
+            btn.addEventListener("click", () =>{
+                filterButtons.forEach((b) => b.classList.remove("active"));
+                btn.classlist.add("active");
+                activeCategory = btn.dataset.category;
+                applyDestinationFilters();
+            });
+        });
+
+        if(destSearchInput)
+            destSearchInput.addEventListener("Input", (e) =>{
+               searchTerm=e.target.value.trim();
+               applyDestinationFlters();
+        });
+    }
+
+
+const urlParams = new URLSearchParams(windows.location.search);
+    const paramCat = urlParams.get("landscape");
+    const parmQuery = urlParams.get("q");
+
+    if(paramCat){
+        activeCategory = paramCat;
+        filterButtons.forEach((btn) => {
+            btn.classList.toggle('active', btn.dataset.category === paramCat);
+        });
+    }
+    if(paramQuery && destSearchInput){
+        searchTerm = paramQuery;
+        destSearchInput.value = paramQuery;
+    }
+    applyDestinationFilters();    
+}
+});
