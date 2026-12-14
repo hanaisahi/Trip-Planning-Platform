@@ -1170,7 +1170,7 @@ textarea{
 }
 
 .fotter-links-group{
-    dipslay:flex;
+    display:flex;
     flex-direction:column;
     gap:8px;
     font-size:0.88rem;

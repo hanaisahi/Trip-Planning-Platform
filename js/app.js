@@ -205,4 +205,37 @@ const urlParams = new URLSearchParams(windows.location.search);
         });
     }
 
-    
+    const registerForm = document.getElementById("registerForm");
+    if(registerForm){
+        registerForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("regName").value.trim();
+            const pass = document.getElementById("regPassword").value;
+            const confrimPass = document.getElementById("regConfirmPassword").value;
+            const feedback = document.getElementById("registerFeedback");
+
+            if(pass !== confirmPass){
+                feedback.className="form-feedback error";
+                feedback.text.Content = "Passwords do not match. Please verify both fields";
+                return;
+
+            }
+
+            feedback.className="form-feedback success";
+            feedback.textContent =`Account created for${name}! You can now explore member departures`;
+            registerForm.reset();
+          
+        });
+    }
+
+    const contactForm = document.getElementById("contactForm");
+    if(contactForm){
+        contactForm.addEventListener("submit",(e) =>{
+            e.preventDefault();
+            const name = document.getElementById("contactName").value.trim();
+            const topic = document.getElementById("contactTopic").value;
+            const feedback = document.getElementById("contactFeedback");
+            feedback.className = "form-feedback succes";
+            feedback.textContent =`Thank you,${name}. Our specialist for "${topic}" will contact you shortly`;
+        });
+    }
