@@ -32,7 +32,68 @@
             </div>
         </div>
     </header>
+    
+    <main>
+        <section class="hero-wrapper container">
+            <div class="hero-card" id="heroSection" style="background-image: url('images/hero-highlands.jpg');">
+              <div class="hero-overlay"></div>
 
+            <div class="hero-top">
+                <span class="hero-location-pill" id="heroLocation">Scottish Highlands</span>
+                <h1 class="hero-display-title" id="heroDisplayTitle">DISCOVER</h1>
+            </div>
+
+            <div class="hero-bottom">
+                <div class="hero-copy">
+                    <h2 class="hero-subtitle" id="heroSubtitle">Explore the beauty of ntues like never before</h2>
+                    <a href="destinations.html" class="btn-light-pill">
+                        <span class="arrow-circle">→</span>
+                        <span> Start Your Journey</span>
+                    </a>
+
+                    <div class="slider-controlls">
+                        <button type="button" class="slider-arrow" id="heroPrev" arial-label="previous Slide">←</button>
+                        <div class="slider-bars" id="heroBars">
+                        <button type="button" class="bar active" data-indes="0" arial-label="Slide 1"></button>
+                        <button type="button" class="bar" data-index="1" arial-label="Slide 2"></button>
+                        <button type="button" class="bar" data-index="2" arial-label="Slide 3"></button>
+                        <button type="button" class="bar" data-index="3" arial-label="Slide 4"></button>
+                    </div>
+                    <button type="button" class="slider-arrow" id="heroNext" arial-label="Next Slide">→</button>
+                </div>
+            </div>
+            
+            <button type="button" class="hero-preview-card" id="heroPreviewTrigger" arial-label="Next Destination Preview">
+                <img id="heroPreviewImg" src="images/hero-amalfi.jpg" alt="Next Slide preview"/>
+                <span class="preview-caption" id="heroPreviewTitle">Next: Amafli Coast</span>
+            </button>
+            </div>
+         </div>
+
+         <form class="search-bar-card" id="homeSearhForm">
+            <div class="search-field">
+                <label for="homeLocationInput">City or Destination</label>
+                <input type="text" id="homeLocationInput" placeholder="e.g. Positano,Lucerne, Bali..."/>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+                <label for="homeDateInput">Preferred Date</label>
+                <input type="date" id="homeDateInput"/>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+                <label for="homeLandscapeSelect">Landscape Type</label>
+                <select id="homeLandscapeSelect">
+                    <option value="all">All Landscape</option>
+                    <option value="coastal">Coastal & Riviera</option>
+                    <option value="mountains">Mountains & Highlands</option>
+                    <option value="lakes">Alpine Lakes & Waterfalls</option>
+                </select>
+            </div>
+            <button type="submit" class="search-submit-btn" arial-label="Search Destinations">⌕</button>   
+         </form>
+        </section>
+    </main>
     <footer class="site-footer">
         <div class="container footer-inner">
             <div class="footer-brand">
