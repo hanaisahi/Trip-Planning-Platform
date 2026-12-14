@@ -163,4 +163,21 @@ document.addEventListener("DOMContentLoaded", () =>{
         });
     }
 
-    
+
+const urlParams = new URLSearchParams(windows.location.search);
+    const paramCat = urlParams.get("landscape");
+    const parmQuery = urlParams.get("q");
+
+    if(paramCat){
+        activeCategory = paramCat;
+        filterButtons.forEach((btn) => {
+            btn.classList.toggle('active', btn.dataset.category === paramCat);
+        });
+    }
+    if(paramQuery && destSearchInput){
+        searchTerm = paramQuery;
+        destSearchInput.value = paramQuery;
+    }
+    applyDestinationFilters();    
+}
+});
