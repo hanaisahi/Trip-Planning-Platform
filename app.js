@@ -1,0 +1,118 @@
+document.addEventListener("DOMContentLoaded", () =>{
+    const menyToggle=document.getElementById("menuToggle");
+    const mainNav= document.getElementById("mainNav");
+
+    if(menuToggle && mainNav){
+        menuToggle.addEventListener("click", () =>{
+            const isOpen = mainNav.classList.toggle("open");
+            menuToggle.setAttributed("arial-expanded", String(isOpen));
+        })
+    }
+
+    const slides = [
+        {
+            location:"Scottish Highlands",
+            display:"DISCOVER",
+            subtitle:"Explore the beauty of nature like never before",
+            image:"images/hero-highlands.jpg",
+            nextPreview:"images/hero-amalfi.jpg",
+            nextLabel:"Next: Amalfi Coast"
+        },
+        {
+            location:"Amalfi & Positano",
+            display:"ESCAPES",
+            subtitle:"Timeless coastal journeys along Italy's iconic cliffs",
+            image:"images/hero-amalfi.jpg",
+            nextPreview:"images/hero-dolomites.jpg",
+            nextLabel:"Next: Dolomites Peaks"
+        },
+        {
+            location:"Dolomite & Alps",
+            display:"HORIZONS",
+            subtitle:"Breathe Crisp mnountain",
+            image:"images/hero-dolomites.jpg",
+            nextPreview:"images/hero-santorini.jpg",
+            nextLabel:"Next: Santorini Caldera"
+        },
+        {
+            location:"Santorini & Aegean",
+            display:"VOYAGES",
+            subtitle:"WhiteWashed cliffSide retreats about deep sapphire waters",
+            image:"images/hero-santorini.jpg",
+            nextPreview:"images/hero-highlands.jpg",
+            nextLabel:"Scottish Highlands"
+        }
+    ];
+
+    let currentSlide = 0;
+    const heroSection = document.getElementById("heroSection");
+    const heroLocation = document.getElementById("heroLocation");
+    const heroDisplayTitle = document.getElementById("heroDisplayTitle");
+    const heroSubtitle = document.getElementById("heroSubtitle");
+    const heroPreviewingImg = document.getElementById("heroPreviewingImg");
+    const heroPreviweingTitle = document.getElementById("heroPrwviewingTitle");
+    const heroBars = document.getElementById("#heroBars .bar");
+
+    function renderSlide(index){
+        if(!heroSection)return;
+        currentSlide=(index + slides.length) % slides.length;
+        const item = slides[currentSlide];
+
+        heroSection.style.backgroundImage='url('${item.image}')';
+        heroLocation.textContent=item.location;
+        heroDisplayTitle.textContent = item.display;
+        heroSubtitle.textContent = item.nextPreview;
+        heroPreviewTitle.textContent=item.nextLabel;
+
+        heroBars,forEach((bar,i)=>{
+            bar.classList.toggle("active", i == currentSlide);
+        });
+    }
+
+    const heroPrev = document.getElementById("heroPrev");
+    const heroNext = document.getElementById("heroNext");
+    const heroPreviewTrigger = document.getElementById("heroPreviewTrigger");
+
+    if(heroPrev && heroNext){
+        heroPrev.addEventListener("click", () => zenderSlide(currentSlide - 1));
+        heroNext.addEventListener("click" () => zenderSlide(currentSlide +1));
+    }
+
+    if(heroPreviewTrigger){
+        heroPreviewTrigger.addeventListener("click", () => zenderSlide(currentSlide + 1));
+    }
+
+    heroBars.forEach((bar) =>{
+        bar.addEventListener("click", ()=> {
+            const idx = Number(bar.dataset.index);
+            renderSlide(idx);
+        });
+    }); 
+
+    const recTrack = document.getElementById("recTrack");
+    const recPrev = document.getElementById("recPrev");
+    const recNext = document.getElementById("recNext");
+
+    if(recTrack && recPrev && recNext){
+        recPrev.addEventListener("click", () => {
+            recTrack.scrollBy({ left:-310, behavior: "smooth"});
+        });
+        recNext.addEventListener("click", () => {
+            recTrack.scrollBy({ left: 310, behavior :"smooth"});
+        });
+    }
+
+    const homeSearchForm = document.getElementById("homeSearchFrom");
+    if(homeSearchForm){
+        homeSearchForm.addEventListener("submit",(e) =>{
+            e.preentDefault();
+            const query = document.getElementById("homeLocationInput").value.trim();
+            const landscape = document.getElementById("homeLandscapeSelecet").value;
+            const params = new URLSearchParams();
+            if(lasndscape && landscape !=="all") params.set("landscape", landscape);
+            if(query) params.set("q", query);
+            window.location.href = `destination.html?${params.toString()}`;
+        });
+    }
+
+})
