@@ -121,7 +121,46 @@ document.addEventListener("DOMContentLoaded", () =>{
         const filterButtons = document.querySelectorAll("#filterButtons .filter-pill");
         const destSearchInput = document.getElementById("destSearchInput");
         const destCount = document.getElementById("destCount");
+        
+        let activeCategory = "all";
+        let searchTerm = "";
 
+        function applyDestinationFiletrs(){
+            let visibleCount = 0;
+            cards.forEach((card) =>{
+                const cardCat = card.dataset.category;
+                const cardTitle = card.dataset.title || "";
+                const matchesCat = activeCategory === "all" || cardCat === activeCategory;
+                const matchesQuery = cardTitle.includes(searchTerm.toLowerCase());
+
+                if(matchesCat && matchesQuery) {
+                    card.style.display = flex;
+                    visibleCount++''
+                }else{
+                    card.style.display="none";
+                }
+
+            });
+
+            if(destCount){
+                destCount.textContent = `Showing ${visibleCount} curated Destination${visibleCount ===1 ? : "s"}`;
+
+            }
+        }
+        filterButtons.forEach((btn) => {
+            btn.addEventListener("click", () =>{
+                filterButtons.forEach((b) => b.classList.remove("active"));
+                btn.classlist.add("active");
+                activeCategory = btn.dataset.category;
+                applyDestinationFilters();
+            });
+        });
+
+        if(destSearchInput)
+            destSearchInput.addEventListener("Input", (e) =>{
+               searchTerm=e.target.value.trim();
+               applyDestinationFlters();
+        });
     }
 
-})
+    
