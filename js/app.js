@@ -193,3 +193,16 @@ const urlParams = new URLSearchParams(windows.location.search);
 
         });
     });
+    const loginForm = document.getElementById("loginForm");
+    if(loginForm){
+        loginForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const email = document.getelementById("loginEmail").value.trim();
+            const feedback = document.getElementById("loginFeedback");
+            feedback.className = "form-feecback succes";
+            feedback.textContent = `Welcome back, ${email}! Redirecting to your curated journeys..`;
+
+        });
+    }
+
+    
